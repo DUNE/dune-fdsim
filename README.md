@@ -1,4 +1,4 @@
-# dune-fdsim
+# dune-fd-sim
 Far-Detector Simulation code for DUNE's Phlex-based software stack
 
 ## Copyright and Licensing
